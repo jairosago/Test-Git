@@ -112,7 +112,7 @@
       <AssemblyReference>System.Linq.Queryable</AssemblyReference>
     </scg:List>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap:VirtualizedContainerService.HintSize="1409.2,2011.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence sap:VirtualizedContainerService.HintSize="1409.2,1888.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="sd2:DataTable" Name="tabla" />
       <Variable x:TypeArguments="x:String" Name="salida" />
@@ -127,7 +127,6 @@
     </sap:WorkflowViewStateService.ViewState>
     <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="553.6,122.4" sap2010:WorkflowViewState.IdRef="WriteLine_16" Text="Esta es una prueba" />
     <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="553.6,122.4" sap2010:WorkflowViewState.IdRef="WriteLine_17" Text="Esta es una prueba" />
-    <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="553.6,122.4" sap2010:WorkflowViewState.IdRef="WriteLine_18" Text="Esta es una prueba" />
     <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="553.6,56.8" sap2010:WorkflowViewState.IdRef="CommentOut_12">
       <ui:CommentOut.Body>
         <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,240.8" sap2010:WorkflowViewState.IdRef="Sequence_13">
